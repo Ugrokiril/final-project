@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
     <meta charset="UTF-8">
@@ -9,10 +9,11 @@
 </head>
 
 <body>
+
     <header>
         <div class="container">
             <a href="#" class="logo">
-                <img src="" alt="NEW LOOK">
+                <img src="logo.png" alt="NEW LOOK">
             </a>
 
             <nav>
@@ -21,7 +22,6 @@
                     <li><a href="#masters">Майстри</a></li>
                     <li><a href="#prices">Ціни</a></li>
                     <li><a href="#reviews">Відгуки</a></li>
-                    <li><a href="#blog">Блог</a></li>
                 </ul>
             </nav>
 
@@ -34,7 +34,6 @@
                 </div>
             </div>
         </div>
-
     </header>
 
     <main>
@@ -64,16 +63,15 @@
                 <h2>КАТАЛОГ ПОСЛУГ</h2>
 
                 <div class="catalog-tabs">
-                    <button type="button" class="tab-btn active">Всі послуги</button>
-                    <button type="button" class="tab-btn">Брови та вії</button>
-                    <button type="button" class="tab-btn">Перманент</button>
-                    <button type="button" class="tab-btn">Манікюр та педикюр</button>
-                    <button type="button" class="tab-btn">Макіяж та депіляція</button>
+                    <button type="button" class="tab-btn active" data-category="all">Всі послуги</button>
+                    <button type="button" class="tab-btn" data-category="brows-lashes">Брови та вії</button>
+                    <button type="button" class="tab-btn" data-category="permanent">Перманент</button>
+                    <button type="button" class="tab-btn" data-category="nails">Манікюр та педикюр</button>
+                    <button type="button" class="tab-btn" data-category="makeup-depilation">Макіяж та депіляція</button>
                 </div>
 
                 <div class="cards-grid">
-
-                    <article class="service-card">
+                    <article class="service-card" data-category="nails">
                         <img src="" alt="Комплекс: манікюр з покриттям">
                         <div class="card-body">
                             <h3>Комплекс: манікюр з покриттям</h3>
@@ -82,7 +80,7 @@
                         </div>
                     </article>
 
-                    <article class="service-card">
+                    <article class="service-card" data-category="nails">
                         <img src="" alt="Комплексний педикюр">
                         <div class="card-body">
                             <h3>Комплексний педикюр</h3>
@@ -91,7 +89,7 @@
                         </div>
                     </article>
 
-                    <article class="service-card">
+                    <article class="service-card" data-category="brows-lashes">
                         <img src="" alt="Нарощення вій 2D">
                         <div class="card-body">
                             <h3>Нарощення вій 2D</h3>
@@ -100,7 +98,7 @@
                         </div>
                     </article>
 
-                    <article class="service-card">
+                    <article class="service-card" data-category="makeup-depilation">
                         <img src="" alt="Вечірній макіяж">
                         <div class="card-body">
                             <h3>Вечірній макіяж</h3>
@@ -109,40 +107,122 @@
                         </div>
                     </article>
 
+                    <article class="service-card" data-category="brows-lashes">
+                        <img src="" alt="Ламінування вій">
+                        <div class="card-body">
+                            <h3>Ламінування вій</h3>
+                            <p class="price">700 грн</p>
+                            <button type="button" class="btn">ЗАПИСАТИСЯ</button>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-category="brows-lashes">
+                        <img src="" alt="Корекція та фарбування брів">
+                        <div class="card-body">
+                            <h3>Корекція та фарбування брів</h3>
+                            <p class="price">500 грн</p>
+                            <button type="button" class="btn">ЗАПИСАТИСЯ</button>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-category="permanent">
+                        <img src="" alt="Акварельні губи">
+                        <div class="card-body">
+                            <h3>Акварельні губи</h3>
+                            <p class="price">3500 грн</p>
+                            <button type="button" class="btn">ЗАПИСАТИСЯ</button>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-category="permanent">
+                        <img src="" alt="Пудрові брови">
+                        <div class="card-body">
+                            <h3>Пудрові брови</h3>
+                            <p class="price">3300 грн</p>
+                            <button type="button" class="btn">ЗАПИСАТИСЯ</button>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
-    </main>
 
-     <footer id="contacts">
-        <div class="container">
-            <div class="footer-left">
-                <a href="#" class="footer-logo">
-                    
-                    <img src="" alt="NEW LOOK">
-                </a>
-                <div class="footer-contacts">
-                    <p>Робітнича 3, ЖК Графіт</p>
-                    <p><a href="tel:+380992985323">+38 099 298 53 23</a></p>
-                    <p><a href="https://instagram.com" target="_blank">@NEW.LOOK.SALON_BORYSPIL</a></p>
+        <section class="prices-section" id="prices">
+            <div class="container">
+                <h2>ПРАЙС-ЛИСТ</h2>
+
+                <div class="price-tabs">
+                    <button type="button" class="price-tab active" data-price-cat="price-brows">Брови та вії</button>
+                    <button type="button" class="price-tab" data-price-cat="price-permanent">Перманент та лазер</button>
+                    <button type="button" class="price-tab" data-price-cat="price-nails">Манікюр та педикюр</button>
+                    <button type="button" class="price-tab" data-price-cat="price-depilation">Депіляція воском</button>
+                    <button type="button" class="price-tab" data-price-cat="price-makeup">Макіяж та зачіски</button>
                 </div>
-            </div>
 
-            <div class="footer-right">
-                <div class="social-icons">
-                    <a href="#" aria-label="Instagram">Instagram</a>
-                    <a href="#" aria-label="Telegram">Telegram</a>
-                    <a href="#" aria-label="Viber">Viber</a>
+                <div class="price-category-block active" id="price-brows">
+                    <div class="price-columns">
+                        <div class="price-group">
+                            <h3>Оформлення брів (Майстер / ТОП Майстер Інна)</h3>
+                            <ul class="price-list">
+                                <li><span>Корекція брів воском / пінцетом</span><span>300 / 300 грн</span></li>
+                                <li><span>Фарбування та корекція хною / фарбою</span><span>500 / 600 грн</span></li>
+                                <li><span>Фарбування хною / фарбою</span><span>300 грн</span></li>
+                                <li><span>Ламі, корекція, фарбування брів</span><span>750 / 850 грн</span></li>
+                                <li><span>Ламі, корекція, без фарбування</span><span>650 / 750 грн</span></li>
+                                <li><span>Знебарвлення брів без тонування та корекції</span><span>400 / 300 грн</span>
+                                </li>
+                                <li><span>Чоловіча корекція брів</span><span>400 грн</span></li>
+                                <li><span>Тонування брів</span><span>150 грн</span></li>
+                            </ul>
+
+                            <h3>Ламінування вій (Мол. майстер / Майстер / ТОП Інна)</h3>
+                            <ul class="price-list">
+                                <li><span>Ламі вій «Lash Botox»</span><span>600 / 700 / 800 грн</span></li>
+                                <li><span>Ламі вій «Lash Filler»</span><span>700 / 800 / 900 грн</span></li>
+                                <li><span>Ламінування нижніх вій</span><span>300 грн</span></li>
+                                <li><span>Фарбування вій</span><span>150 грн</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="price-group">
+                            <h3>Нарощення вій (Мол. майстер / Майстер / ТОП-майстер)</h3>
+                            <ul class="price-list">
+                                <li><span>Класичне нарощення</span><span>500 / 700 / 800 грн</span></li>
+                                <li><span>Нарощення 2D</span><span>600 / 800 / 900 грн</span></li>
+                                <li><span>Нарощення 3D</span><span>650 / 850 / 950 грн</span></li>
+                                <li><span>Нарощення 4D</span><span>— / 900 / 1000 грн</span></li>
+                                <li><span>Нарощення 5D і більше</span><span>від 1000 грн</span></li>
+                                <li><span>Кольорові / аніме / ефект Кім / стрази</span><span>+100 грн</span></li>
+                                <li><span>LED нарощення вій</span><span>+200 грн</span></li>
+                                <li><span>Зняття вій</span><span>200 грн</span></li>
+                                <li><span>Зняття вій з подальшим нарощенням</span><span>100 грн</span></li>
+                            </ul>
+
+                            <h3>Комплекси</h3>
+                            <ul class="price-list">
+                                <li><span>Комплекс манікюр + педикюр</span><span>+200 грн</span></li>
+                                <li><span>Комплекс манікюр + вії</span><span>+300 грн</span></li>
+                                <li><span>Комплекс педикюр + вії</span><span>+200 грн</span></li>
+                                <li><span>Нарощування вій у кріслі реклайнер</span><span>+150 грн</span></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
-                <div class="footer-copyright">
-                    <p>© 2024 NEW LOOK. All rights reserved.</p>
-                    <p>м. Бориспіль</p>
-                </div>
-            </div>
-        </div>
-    </footer>
 
-    <script src="script.js"></script>
-</body>
+                <div class="price-category-block" id="price-permanent">
+                    <div class="price-columns">
+                        <div class="price-group">
+                            <h3>Перманентний макіяж</h3>
+                            <ul class="price-list">
+                                <li><span>Пудрові брови (корекція — 1800 грн)</span><span>3300 грн</span></li>
+                                <li><span>Апаратний волосок (корекція — 2500 грн)</span><span>4000 грн</span></li>
+                                <li><span>Акварельні губи (корекція — 1800 грн)</span><span>3500 грн</span></li>
+                                <li><span>Стрілка класична (корекція — 1300 грн)</span><span>2500 грн</span></li>
+                                <li><span>Стрілка з розтушуванням (корекція — 1800 грн)</span><span>3000 грн</span></li>
+                                <li><span>Міжвійка (корекція — 800 грн)</span><span>1500 грн</span></li>
+                                <li><span>Перекриття старого перманенту</span><span>3000 грн</span></li>
+                                <li><span>Видалення ремувером</span><span>1000 грн</span></li>
+                            </ul>
+                        </div>
 
-</html>
+                        <div class="price-group">
+                            <h3>Лазерне видалення та пілінг</h3>
