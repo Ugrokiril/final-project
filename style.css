@@ -1,4 +1,4 @@
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
 
 * {
   box-sizing: border-box;
@@ -44,7 +44,8 @@ body {
 
 header {
   background-color: #111111;
-  height: 90px;
+  min-height: 90px;
+  padding: 12px 0;
   display: flex;
   align-items: center;
 }
@@ -54,6 +55,7 @@ header .container {
   justify-content: space-between;
   align-items: center;
   width: 100%;
+  gap: 16px;
 }
 
 .logo img {
@@ -68,6 +70,7 @@ header .container {
   list-style: none;
   display: flex;
   gap: 24px;
+  flex-wrap: wrap;
 }
 
 .nav-menu a {
@@ -86,6 +89,7 @@ header .container {
   display: flex;
   align-items: center;
   gap: 24px;
+  flex-wrap: wrap;
 }
 
 .header-actions .btn {
@@ -95,13 +99,14 @@ header .container {
 
 .social-icons {
   display: flex;
-  gap: 12px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .social-icons a {
   min-width: 28px;
   height: 28px;
-  padding: 0 8px;
+  padding: 0 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -110,6 +115,12 @@ header .container {
   color: #FFFFFF;
   font-size: 11px;
   text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.social-icons a:hover {
+  background-color: #C5A059;
+  color: #111111;
 }
 
 .hero {
@@ -192,7 +203,9 @@ header .container {
 }
 
 .catalog h2,
-.prices-section h2 {
+.prices-section h2,
+.info-section h2,
+.booking-section h2 {
   font-size: 36px;
   font-weight: 700;
   color: #111111;
@@ -222,6 +235,7 @@ header .container {
   border: none;
   border-radius: 4px;
   cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .price-tab {
@@ -290,6 +304,64 @@ header .container {
   font-size: 14px;
 }
 
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.pager.is-hidden {
+  display: none;
+}
+
+.pager-btn {
+  height: 38px;
+  padding: 0 18px;
+  background-color: #111111;
+  color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.pager-btn:hover:not(:disabled) {
+  background-color: #C5A059;
+  color: #111111;
+}
+
+.pager-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pager-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pager-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #111111;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.pager-dot.active {
+  background-color: #C5A059;
+  border-color: #111111;
+}
+
 .prices-section {
   background-color: #FFFFFF;
   padding: 80px 0;
@@ -342,6 +414,10 @@ header .container {
   transition: color 0.2s;
 }
 
+.price-list li.price-page-hidden {
+  display: none;
+}
+
 .price-list li:hover {
   color: #C5A059;
 }
@@ -355,7 +431,79 @@ header .container {
   text-align: center;
   font-size: 13px;
   color: #666666;
-  margin-top: 32px;
+  margin-top: 24px;
+}
+
+.info-section {
+  padding: 64px 0;
+  background-color: #FFFFFF;
+}
+
+.info-section--alt {
+  background-color: #F8F5F5;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  border: 1px solid #E5E5E5;
+  border-radius: 6px;
+  padding: 24px;
+  background-color: #FFFFFF;
+}
+
+.info-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #111111;
+}
+
+.info-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+.booking-section {
+  background-color: #D4A5A5;
+  padding: 64px 0;
+}
+
+.booking-subtitle {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111111;
+}
+
+.booking-form {
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.booking-form input {
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #111111;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  color: #111111;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+}
+
+.booking-form .btn {
+  height: 46px;
+  font-size: 14px;
 }
 
 footer {
@@ -397,6 +545,10 @@ footer .container {
   text-decoration: none;
 }
 
+.footer-contacts a:hover {
+  color: #C5A059;
+}
+
 .footer-booking {
   display: flex;
   flex-direction: column;
@@ -419,33 +571,6 @@ footer .container {
   margin-bottom: 14px;
 }
 
-.footer-booking form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  width: 100%;
-}
-
-.footer-booking input {
-  height: 40px;
-  padding: 0 12px;
-  border: 1px solid #333333;
-  border-radius: 4px;
-  background-color: #222222;
-  color: #FFFFFF;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 13px;
-}
-
-.footer-booking input::placeholder {
-  color: #888888;
-}
-
-.footer-booking input:focus {
-  outline: none;
-  border-color: #C5A059;
-}
-
 .footer-booking .btn {
   height: 40px;
   width: 100%;
@@ -464,4 +589,80 @@ footer .container {
   font-size: 12px;
   color: #CCCCCC;
   line-height: 1.5;
+}
+
+@media (max-width: 1280px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 282px);
+  }
+}
+
+@media (max-width: 992px) {
+
+  header .container,
+  .hero .container,
+  footer .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 420px;
+    height: 320px;
+    margin-right: 0;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 282px));
+  }
+
+  .price-columns,
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-left {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-right,
+  .footer-copyright {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    width: 100%;
+  }
+
+  .price-list li {
+    flex-direction: column;
+    gap: 4px;
+  }
 }
